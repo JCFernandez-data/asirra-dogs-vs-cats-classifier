@@ -2,3 +2,4 @@ __pycache__
 .env
 .learndata/
 models/
+data/dataset.zip
